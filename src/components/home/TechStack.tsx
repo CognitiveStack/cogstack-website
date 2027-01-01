@@ -55,12 +55,12 @@ export function TechStack() {
           <p className="mt-2 text-muted-foreground">
             See our infrastructure:{" "}
             <Link
-              href="https://github.com/mindset-dev"
+              href="https://github.com/CognitiveStack"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1 text-primary hover:underline"
             >
-              github.com/mindset-dev
+              github.com/CognitiveStack
               <ExternalLink className="h-3 w-3" />
             </Link>
           </p>

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -21,7 +22,15 @@ export function Header() {
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
         {/* Logo */}
         <div className="flex lg:flex-1">
-          <Link href="/" className="-m-1.5 p-1.5">
+          <Link href="/" className="-m-1.5 flex items-center gap-2.5 p-1.5">
+            <Image
+              src="/images/cogstack-logo.svg"
+              alt=""
+              width={33}
+              height={36}
+              className="h-9 w-auto"
+              preload
+            />
             <span className="text-xl font-bold text-primary">CogStack</span>
           </Link>
         </div>

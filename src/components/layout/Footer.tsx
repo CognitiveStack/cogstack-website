@@ -77,12 +77,12 @@ export function Footer() {
               <li className="flex items-center gap-2 text-sm text-muted-foreground">
                 <Github className="h-4 w-4" />
                 <a
-                  href="https://github.com/mindset-dev"
+                  href="https://github.com/CognitiveStack"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-foreground"
                 >
-                  github.com/mindset-dev
+                  github.com/CognitiveStack
                 </a>
               </li>
             </ul>
@@ -92,7 +92,7 @@ export function Footer() {
         {/* Copyright */}
         <div className="mt-8 border-t border-border pt-8 text-center">
           <p className="text-sm text-muted-foreground">
-            &copy; {new Date().getFullYear()} CogStack (Cognitive Stack Pty Ltd). All rights reserved.
+            &copy; {new Date().getFullYear()} CogStack. All rights reserved.
           </p>
         </div>
       </div>

@@ -14,7 +14,7 @@ Build the marketing/portfolio website for **CogStack** (Cognitive Stack) - an AI
 ## Brand Identity
 
 ### Company Name
-**CogStack** (Cognitive Stack Pty Ltd)
+**CogStack**
 
 ### Tagline
 "The Full Stack for AI Intelligence"
