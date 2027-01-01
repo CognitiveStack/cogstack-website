@@ -2,7 +2,7 @@
 
 ## 1. Executive Summary
 
-CogStack Website is the marketing and portfolio website for **CogStack** (Cognitive Stack Pty Ltd), an AI Infrastructure Engineering firm based in South Africa. The company specializes in building production-grade cognitive systems for enterprises, differentiating itself from generic "AI consulting" by focusing on the complete infrastructure stack: memory fabric, cognitive systems, and orchestration layers.
+CogStack Website is the marketing and portfolio website for **CogStack**, an AI Infrastructure Engineering firm based in South Africa. The company specializes in building production-grade cognitive systems for enterprises, differentiating itself from generic "AI consulting" by focusing on the complete infrastructure stack: memory fabric, cognitive systems, and orchestration layers.
 
 The website serves as the primary digital presence for CogStack, showcasing technical expertise, service offerings, and the unique 4-layer cognitive architecture that underpins all client solutions. The target audience includes enterprise decision-makers and technical leaders in South Africa seeking robust AI infrastructure solutions.
 
@@ -707,7 +707,7 @@ The MVP is successful when:
 ```
 Charles Vosloo
 Founder & Lead Engineer
-CogStack (Cognitive Stack Pty Ltd)
+CogStack
 Email: charles@cogstack.co.za
 Location: Johannesburg, South Africa
 ```
