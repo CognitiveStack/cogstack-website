@@ -69,12 +69,12 @@ export function Approach() {
               templates on GitHub.
             </p>
             <Link
-              href="https://github.com/mindset-dev"
+              href="https://github.com/CognitiveStack"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-4 inline-flex items-center gap-2 text-primary hover:underline"
             >
-              github.com/mindset-dev
+              github.com/CognitiveStack
               <ExternalLink className="h-4 w-4" />
             </Link>
           </div>

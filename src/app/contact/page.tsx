@@ -76,12 +76,12 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-medium text-foreground">GitHub</h3>
                     <a
-                      href="https://github.com/mindset-dev"
+                      href="https://github.com/CognitiveStack"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-muted-foreground hover:text-primary"
                     >
-                      github.com/mindset-dev
+                      github.com/CognitiveStack
                     </a>
                   </div>
                 </div>
